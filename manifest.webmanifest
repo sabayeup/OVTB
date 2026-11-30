@@ -1,9 +1,1 @@
-{
-  "name": "OVTB — Progression",
-  "short_name": "OVTB",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#101114",
-  "theme_color": "#e60012",
-  "orientation": "portrait"
-}
+{"name":"Nihongoi — grammaire et vocabulaire japonais","short_name":"Nihongoi","lang":"fr","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#58cc02","theme_color":"#58cc02","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
